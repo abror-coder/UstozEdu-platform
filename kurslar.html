@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UstozEdu — Kurslar</title>
+    <link rel="stylesheet" href="./index.css">
+        <link rel="shortcut icon" href="/photo_2025-11-18_09-20-38.jpg" type="image/x-icon">
+
+    <style>
+        main{margin-top: -600px;}
+        .hero{padding:0px 0;text-align:center}
+        .hero h1{margin:0 0 10px;font-size:2rem}
+        .hero p{margin:0;color:#555}
+        .courses{max-width:1100px;margin:30px auto;padding:0 16px}
+        .course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+        .card{background:#fff;border:1px solid #e6e6e6;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+        .card img{width:150px;height:150px;object-fit:contain;margin:20px auto 0}
+        .card-body{padding:14px;flex:1;display:flex;flex-direction:column}
+        .card-body h3{margin:0 0 8px;font-size:1.05rem}
+        .card-body p{flex:1;margin:0 0 12px;color:#666;font-size:0.95rem}
+        .card-footer{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-top:1px solid #f0f0f0}
+        .card button{height: 40px; background-color: #2563eb; border: none;  color: white; cursor: pointer; font-size: 1rem; padding: 0 16px;}
+        .btn{background:#2563eb;color:white;padding:8px 12px;border-radius:6px;text-decoration:none}
+        @media (max-width:580px){
+            .hero h1{font-size:1.4rem}
+            section{
+                margin-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav">
+            <div class="logo">UstozEdu</div>
+            <ul class="menu">
+                <li><a href="./index.html">Asosiy</a></li>
+                <li><a class="active" href="./kurslar.html">Kurslar</a></li>
+                <li><a href="./bizhaqimizda.html">Biz haqimizda</a></li>
+                <li><a href="./boglanish.html">Bog'lanish</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero">
+            <h1>Bizning Kurslar</h1>
+            <p>Amaliy va sifatli kurslar — boshlang'ichdan professionalgacha.</p>
+        </section>
+
+        <section class="courses">
+            <div class="course-grid">
+                <article class="card">
+                    <img src="./html5_18891.webp" alt="HTML va CSS">
+                    <div class="card-body">
+                        <h3>HTML </h3>
+                        <p>Veb sahifalarni yaratishning asosiy tuzilmasi.</p>
+                    </div>
+                              <button><a style="color: white;" href="./htmlpage.html">Kurish</a></button>
+
+                </article>
+                <article class="card">
+                    <img src="./css-icon5555.logowik.com.webp" alt="HTML va CSS">
+                    <div class="card-body">
+                        <h3> CSS</h3>
+                       <p>Veb sahifalarni yaratishning asoslari: tuzilma, dizayn va responsivlik.</p>
+                    </div>
+               <button><a style="color: white;" href="./csspage.html">Kurish</a></button>
+                </article>
+                <article class="card">
+                    <img src="./JavaScript-logo.png" alt="JavaScript">
+                    <div class="card-body">
+                        <h3>JavaScript</h3>
+                        <p>Interaktiv veb ilovalar — DOM, fetch API va zamonaviy sintaksis (ES6+).</p>
+                    </div>
+                                <button><a style="color: white;" href="./javascriptpage.html">Kurish</a></button>   
+                </article>
+
+                <article class="card">
+                    <img src="./Python-logo-notext.svg.png" alt="Python">
+                    <div class="card-body">
+                        <h3>Python</h3>
+                        <p>Dasturlash asoslari, ma'lumotlar ishlash va veb backend boshlang'ich kursi.</p>
+                    </div>
+                              <button><a style="color: white;" href="./pythonpage.html">Kurish</a></button>
+                </article>
+
+                <article class="card">
+                    <img src="./rc-nobg.small.png" alt="React">
+                    <div class="card-body">
+                        <h3>Robocontest</h3>
+                        <p>Robocontestda qatnashish uchun tayyorgarlik kursi.</p>
+                    </div>
+                            <button><a style="color: white;" href="./robocontestpage.html">Kurish</a></button>
+
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align:center;padding:18px 0;color:#666">© 2025 UstozEdu</footer>
+</body>
+</html>

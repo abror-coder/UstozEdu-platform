@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda | UstozEdu</title>
+        <link rel="shortcut icon" href="/photo_2025-11-18_09-20-38.jpg" type="image/x-icon">
+
+    <link rel="stylesheet" href="./index.css">
+
+    <style>
+        /* ABOUT PAGE */
+        .about {
+            padding: 60px;
+        }
+
+        .about h1 {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 20px;
+        }
+
+        .about h1 span {
+            color: #2eb2ff;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+            max-width: 900px;
+            margin-bottom: 40px;
+        }
+
+        .about-cards {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 260px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0px 8px 25px rgba(46, 178, 255, 0.15);
+            border: 1px solid rgba(46, 178, 255, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h2 {
+            color: #2eb2ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .stats {
+            margin-top: 60px;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            flex: 1;
+            min-width: 200px;
+            background: linear-gradient(135deg, #2eb2ff, #5cdcf0);
+            color: #fff;
+            padding: 30px;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        .stat h3 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .stat span {
+            font-size: 18px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about {
+                padding: 30px 20px;
+            }
+
+            .about h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- NAVBAR -->
+        <div class="nav">
+            <div class="logo">UstozEdu</div>
+            <ul class="menu">
+                <li><a href="./index.html">Asosiy</a></li>
+                <li><a href="./kurslar.html">Kurslar</a></li>
+                <li><a href="./bizhaqimizda.html">Biz haqimizda</a></li>
+                <li><a href="./boglanish.html">Bog‘lanish</a></li>
+            </ul>
+        </div>
+
+        <!-- ABOUT CONTENT -->
+        <section class="about">
+            <h1>Biz <span>UstozEdu</span> jamoasimiz</h1>
+
+            <p>
+                UstozEdu — bu zamonaviy onlayn ta’lim platformasi bo‘lib,
+                dasturlashni oson, tushunarli va amaliy tarzda o‘rganish
+                imkonini beradi. Bizning asosiy maqsadimiz — yoshlarni
+                IT sohasiga tayyorlash va kuchli mutaxassis qilib yetishtirish.
+            </p>
+
+            <div class="about-cards">
+                <div class="card">
+                    <h2>🎯 Maqsadimiz</h2>
+                    <p>
+                        Har bir o‘quvchiga sifatli ta’lim berish,
+                        real loyihalar orqali bilimni mustahkamlash.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>📚 Ta’lim usuli</h2>
+                    <p>
+                        Video darslar, testlar va amaliy mashqlar
+                        orqali o‘rganish jarayonini qiziqarli qilish.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>🚀 Natija</h2>
+                    <p>
+                        Kurs yakunida o‘quvchilar real loyiha
+                        va mustahkam bilimga ega bo‘lishadi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>500+</h3>
+                    <span>O‘quvchilar</span>
+                </div>
+
+                <div class="stat">
+                    <h3>30+</h3>
+                    <span>Video darslar</span>
+                </div>
+
+                <div class="stat">
+                    <h3>10+</h3>
+                    <span>Kurslar</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

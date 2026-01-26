@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bog‘lanish | UstozEdu</title>
+        <link rel="shortcut icon" href="/photo_2025-11-18_09-20-38.jpg" type="image/x-icon">
+
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* NAVBAR */
+.nav {
+    width: 100%;
+    height: 80px;
+    padding: 20px 60px;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 4px rgba(92, 220, 240, 0.25);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2eb2ff;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu li a {
+    font-size: 17px;
+    font-weight: 600;
+    color: #867c7c;
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
+
+}
+
+.menu li a:hover {
+    color: #2eb2ff;
+}
+
+
+
+        /* MAIN */
+        .contact-container {
+            max-width: 1000px;
+            margin: 60px auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-info h2 {
+            color: #2a5298;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .contact-info div {
+            margin-top: 20px;
+        }
+
+        /* FORM */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #2a5298;
+        }
+
+        button {
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #2a5298;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e3c72;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            color: #fff;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav {
+                flex-direction: column;
+                gap: 5px;
+                padding: 20px;
+            }
+
+            .menu {
+                gap: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin: 30px 15px;
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <div class="logo">UstozEdu</div>
+        <ul class="menu">
+            <li><a href="./index.html">Asosiy</a></li>
+            <li><a href="./kurslar.html">Kurslar</a></li>
+            <li><a href="./bizhaqimizda.html">Biz haqimizda</a></li>
+            <li><a href="./boglanish.html">Bog‘lanish</a></li>
+        </ul>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Biz bilan bog‘laning</h2>
+            <p>Agar sizda savollar, takliflar yoki hamkorlik bo‘yicha murojaat bo‘lsa — bemalol yozing.</p>
+
+            <div>
+                <p><b>📍 Manzil:</b> Angren, O‘zbekiston</p>
+                <p><b>📞 Telefon:</b> +998 94-944-54-57</p>
+                <p><b>✉️ Telegram:</b> https://t.me/ustoz_eduuz</p>
+            </div>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="email" placeholder="Email manzilingiz" required>
+            <textarea placeholder="Xabaringiz..."></textarea>
+            <button type="submit">Yuborish</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2025 UstozEdu. Barcha huquqlar himoyalangan.
+    </footer>
+
+</body>
+</html>
